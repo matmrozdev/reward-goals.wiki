@@ -1,0 +1,76 @@
+# Development Workflow and Roadmap
+
+## Issue-driven development
+
+Each meaningful change originates from a GitHub Issue that defines scope and acceptance criteria.
+
+```text
+Issue
+  |
+  v
+Feature branch
+  |
+  v
+Implementation
+  |
+  v
+Tests and validation
+  |
+  v
+Pull Request
+  |
+  v
+CI and review
+  |
+  v
+Squash merge
+  |
+  v
+main
+```
+
+The `main` branch should remain stable.
+
+## Branch convention
+
+Branches use:
+
+```text
+<type>/<issue-number>-<description>
+```
+
+Examples:
+
+```text
+feat/10-user-registration
+chore/3-typescript-config
+fix/25-goal-progress-calculation
+test/14-auth-integration-tests
+```
+
+The repository's current agent and Git hooks contain the authoritative workflow rules.
+
+## Roadmap
+
+### Foundation — In progress
+
+Establish the workspace, development environment, standards, and technical foundation required for feature development.
+
+### Authentication — Planned
+
+Implement the complete authentication and session flow between the mobile application and backend.
+
+### Goals — Planned
+
+Introduce user-owned goal-management functionality.
+
+### Progress and Rewards — Planned
+
+Implement the core product flow for recording progress, calculating goal state, and making associated rewards available.
+
+### Quality and Portfolio — Planned
+
+Improve testing, reliability, CI/CD, observability, documentation, release automation, and overall production readiness.
+
+This roadmap is intentionally high-level. Milestones and [GitHub Issues](https://github.com/matmrozdev/reward-goals/issues) track the detailed work and are the source of truth for current status.
+
