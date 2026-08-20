@@ -15,7 +15,8 @@ Users can create an account, sign in, maintain an authenticated session, and sig
 Authenticated users can create and manage only their own Goals through the
 implemented API. The mobile application can list owned Goals and show their
 details, progress, schedule, lifecycle status, and optional reward. Mobile
-creation, editing, progress actions, and lifecycle controls remain pending.
+creation, editing, archival, restoration, and abandonment controls are also
+implemented. Mobile progress actions remain pending.
 The finalized [Goal Domain Contract](Goal-Domain-Contract) defines finite and
 ongoing Goals, optional weekday schedules, lifecycle behavior, archival, and
 history-preserving editing rules for the implementation.
@@ -42,7 +43,7 @@ The Goal contract and API implementation are complete under
 integration coverage and the mobile read experience are complete under
 [#41](https://github.com/matmrozdev/reward-goals/issues/41) and
 [#42](https://github.com/matmrozdev/reward-goals/issues/42). Mobile Goal
-management actions remain pending under
+management is complete under
 [#43](https://github.com/matmrozdev/reward-goals/issues/43).
 
 ## Out of scope

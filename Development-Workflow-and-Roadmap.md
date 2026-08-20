@@ -75,7 +75,7 @@ session restoration, logout, theming, and mobile server-state foundations are
 implemented together under
 [#34](https://github.com/matmrozdev/reward-goals/issues/34).
 
-### Goals — Current delivery area
+### Goals — Implemented
 
 The MVP [Goal Domain Contract](Goal-Domain-Contract) is finalized under
 [#39](https://github.com/matmrozdev/reward-goals/issues/39), and authenticated
@@ -84,8 +84,9 @@ Goal persistence and REST management are implemented under
 integration coverage and the mobile Goal list and detail experience are
 implemented under [#41](https://github.com/matmrozdev/reward-goals/issues/41)
 and [#42](https://github.com/matmrozdev/reward-goals/issues/42). Mobile Goal
-management actions remain pending under
-[#43](https://github.com/matmrozdev/reward-goals/issues/43), coordinated by
+creation, editing, archival, restoration, and abandonment are implemented under
+[#43](https://github.com/matmrozdev/reward-goals/issues/43), completing the
+Goal management delivery coordinated by
 [#46](https://github.com/matmrozdev/reward-goals/issues/46).
 
 ### Progress and Rewards — Planned

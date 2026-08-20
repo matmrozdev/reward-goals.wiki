@@ -49,8 +49,10 @@ presentation live under `src/features/goals`. The authenticated mobile
 experience lists a user's Goals and presents finite or ongoing progress,
 optional schedules, lifecycle state, and optional rewards in detail views.
 Expo Router continues to provide thin route boundaries, while TanStack React
-Query owns Goal server state. Mobile Goal management actions remain planned
-under [#43](https://github.com/matmrozdev/reward-goals/issues/43).
+Query owns Goal server state and mutation lifecycles. Users can create and edit
+Goals, choose optional schedules and rewards, archive or restore Goals, and
+confirm abandonment. This Goal management delivery is tracked under
+[#43](https://github.com/matmrozdev/reward-goals/issues/43).
 
 ## Product experience
 

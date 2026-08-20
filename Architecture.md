@@ -66,5 +66,6 @@ boundaries. Goal persistence and the authenticated API are implemented: the
 backend owns Goal lifecycle, resource ownership, progress history, and
 authoritative derived state. The mobile application now reads that state through
 feature-owned authenticated queries and presents Goal lists and details without
-becoming the source of truth. Submitting Goal management and progress actions
-from the client remains pending.
+becoming the source of truth. Feature-owned mutations submit Goal creation,
+editing, archival, restoration, and abandonment actions while the API remains
+authoritative. Mobile progress actions remain pending.
