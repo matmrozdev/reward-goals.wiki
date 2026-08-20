@@ -64,6 +64,7 @@ authentication, token rotation, validation, and persistence access.
 The finalized [Goal Domain Contract](Goal-Domain-Contract) extends these
 boundaries. Goal persistence and the authenticated API are implemented: the
 backend owns Goal lifecycle, resource ownership, progress history, and
-authoritative derived state. The mobile Goal experience will present and submit
-user actions without becoming the source of truth; that client functionality
-remains pending.
+authoritative derived state. The mobile application now reads that state through
+feature-owned authenticated queries and presents Goal lists and details without
+becoming the source of truth. Submitting Goal management and progress actions
+from the client remains pending.

@@ -81,8 +81,10 @@ The MVP [Goal Domain Contract](Goal-Domain-Contract) is finalized under
 [#39](https://github.com/matmrozdev/reward-goals/issues/39), and authenticated
 Goal persistence and REST management are implemented under
 [#40](https://github.com/matmrozdev/reward-goals/issues/40). Real-database Goal
-integration coverage and mobile Goal management remain pending under
-[#41](https://github.com/matmrozdev/reward-goals/issues/41) through
+integration coverage and the mobile Goal list and detail experience are
+implemented under [#41](https://github.com/matmrozdev/reward-goals/issues/41)
+and [#42](https://github.com/matmrozdev/reward-goals/issues/42). Mobile Goal
+management actions remain pending under
 [#43](https://github.com/matmrozdev/reward-goals/issues/43), coordinated by
 [#46](https://github.com/matmrozdev/reward-goals/issues/46).
 

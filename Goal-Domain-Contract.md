@@ -6,8 +6,9 @@ product contract for the API and mobile delivery tracked in
 [#40](https://github.com/matmrozdev/reward-goals/issues/40) through
 [#43](https://github.com/matmrozdev/reward-goals/issues/43).
 
-The contract and authenticated Goal API are implemented. Dedicated integration
-coverage and the mobile Goal experience remain pending.
+The contract, authenticated Goal API, real-database integration coverage, and
+mobile Goal list and detail experience are implemented. Mobile creation,
+editing, progress actions, and lifecycle controls remain pending.
 
 ## MVP behavior
 

@@ -47,8 +47,9 @@ workspace, with Prisma, PostgreSQL, Docker-based local infrastructure, and the
 end-to-end authentication foundation implemented. The
 [MVP Goal domain contract](Goal-Domain-Contract) is finalized, and user-owned
 Goal management is the current delivery area. The authenticated, user-owned
-Goal API is implemented; dedicated integration coverage and the mobile Goal
-experience remain pending under the linked delivery issues.
+Goal API and its real-database integration coverage are implemented. The mobile
+application now provides authenticated Goal list and detail views; mobile
+creation, editing, progress actions, and lifecycle controls remain pending.
 
 Development is organized through GitHub Issues, milestones, feature branches, pull requests, and automated checks. Detailed implementation work belongs in [GitHub Issues](https://github.com/matmrozdev/reward-goals/issues); this Wiki stays intentionally high-level.
 

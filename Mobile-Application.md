@@ -42,6 +42,16 @@ reusable components,
 the coordinated authentication delivery in
 [#34](https://github.com/matmrozdev/reward-goals/issues/34).
 
+## Goal ownership
+
+Goal requests, query keys, server-state hooks, screens, and business-specific
+presentation live under `src/features/goals`. The authenticated mobile
+experience lists a user's Goals and presents finite or ongoing progress,
+optional schedules, lifecycle state, and optional rewards in detail views.
+Expo Router continues to provide thin route boundaries, while TanStack React
+Query owns Goal server state. Mobile Goal management actions remain planned
+under [#43](https://github.com/matmrozdev/reward-goals/issues/43).
+
 ## Product experience
 
 The mobile experience should keep the core loop legible:
