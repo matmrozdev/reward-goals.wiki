@@ -62,8 +62,8 @@ migrations define the user and refresh-session foundation, while the API owns
 authentication, token rotation, validation, and persistence access.
 
 The finalized [Goal Domain Contract](Goal-Domain-Contract) extends these
-boundaries for the next delivery area: the backend will own Goal lifecycle,
-resource ownership, progress history, and authoritative derived state, while
-the mobile application will present and submit user actions. The contract is
-complete; the Goal persistence, API, and mobile functionality are not yet
-implemented.
+boundaries. Goal persistence and the authenticated API are implemented: the
+backend owns Goal lifecycle, resource ownership, progress history, and
+authoritative derived state. The mobile Goal experience will present and submit
+user actions without becoming the source of truth; that client functionality
+remains pending.

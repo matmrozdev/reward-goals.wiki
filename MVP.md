@@ -12,7 +12,8 @@ Users can create an account, sign in, maintain an authenticated session, and sig
 
 ### Goal management
 
-Authenticated users will be able to create and manage only their own Goals.
+Authenticated users can create and manage only their own Goals through the
+implemented API. The mobile Goal experience remains pending.
 The finalized [Goal Domain Contract](Goal-Domain-Contract) defines finite and
 ongoing Goals, optional weekday schedules, lifecycle behavior, archival, and
 history-preserving editing rules for this upcoming implementation.
@@ -33,9 +34,12 @@ One optional, one-time reward with a title may be associated with a Goal. Its
 required-progress threshold is independent of Goal completion, so an ongoing
 Goal may unlock its reward and remain active.
 
-The Goal contract is finalized, but the Goal API and mobile experience remain
-pending under [#40](https://github.com/matmrozdev/reward-goals/issues/40)
-through [#43](https://github.com/matmrozdev/reward-goals/issues/43).
+The Goal contract and API implementation are complete under
+[#39](https://github.com/matmrozdev/reward-goals/issues/39) and
+[#40](https://github.com/matmrozdev/reward-goals/issues/40). Dedicated API
+integration coverage and the mobile experience remain pending under
+[#41](https://github.com/matmrozdev/reward-goals/issues/41) through
+[#43](https://github.com/matmrozdev/reward-goals/issues/43).
 
 ## Out of scope
 

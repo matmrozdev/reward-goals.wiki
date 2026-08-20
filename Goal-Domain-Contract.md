@@ -2,11 +2,12 @@
 
 This page records the finalized MVP Goal domain decisions from
 [#39](https://github.com/matmrozdev/reward-goals/issues/39). It is the shared
-product contract for the upcoming API and mobile implementation in
+product contract for the API and mobile delivery tracked in
 [#40](https://github.com/matmrozdev/reward-goals/issues/40) through
 [#43](https://github.com/matmrozdev/reward-goals/issues/43).
 
-The contract is complete, but Goal functionality is not yet implemented.
+The contract and authenticated Goal API are implemented. Dedicated integration
+coverage and the mobile Goal experience remain pending.
 
 ## MVP behavior
 

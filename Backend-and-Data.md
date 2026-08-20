@@ -35,6 +35,15 @@ emails are normalized before persistence, password hashes are never returned,
 and only refresh-token digests are stored. Refresh-session consumption and
 replacement occur transactionally.
 
+The Goal schema and authenticated REST API are implemented under
+[#40](https://github.com/matmrozdev/reward-goals/issues/40). The backend stores
+user-owned finite and ongoing Goals, canonical weekday schedules, historical
+count-progress entries, and one optional reward definition. Ownership and
+authoritative lifecycle, completion, archival, and reward state are enforced
+by backend queries and transactional domain logic. Dedicated real-database Goal
+integration coverage remains pending under
+[#41](https://github.com/matmrozdev/reward-goals/issues/41).
+
 ## Data ownership
 
 User-owned resources must be scoped to the authenticated user in backend queries and domain logic. Identifier knowledge alone must never grant access to another user's data.
