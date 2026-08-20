@@ -73,8 +73,9 @@ Establish the workspace, development environment, standards, and technical found
 Registration, access and refresh tokens, protected API access, secure mobile
 session restoration, logout, theming, and mobile server-state foundations are
 implemented together under
-[#34](https://github.com/matmrozdev/reward-goals/issues/34) and are pending the
-normal review and merge workflow.
+[#34](https://github.com/matmrozdev/reward-goals/issues/34). Native iOS and
+Android smoke verification remains before the coordinated authentication
+foundation is considered complete.
 
 ### Goals — Planned
 
