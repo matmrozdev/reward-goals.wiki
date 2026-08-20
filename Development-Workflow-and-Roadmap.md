@@ -11,6 +11,9 @@ Issue
 Feature branch
   |
   v
+Requirements refinement
+  |
+  v
 Implementation
   |
   v
@@ -30,6 +33,15 @@ main
 ```
 
 The `main` branch should remain stable.
+
+Before implementation, the agent treats the Issue Description, Scope, and
+Acceptance Criteria as the primary requirements, then inspects relevant code,
+rules, documentation, contracts, and schemas. It asks targeted questions only
+when that context leaves a material product, architecture, data, security,
+contract, or user-experience decision unresolved. Conventional implementation
+details follow existing project rules and patterns without additional
+questions. This refinement workflow is tracked by
+[#37](https://github.com/matmrozdev/reward-goals/issues/37).
 
 ## Branch convention
 
