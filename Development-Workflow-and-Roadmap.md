@@ -56,9 +56,13 @@ The repository's current agent and Git hooks contain the authoritative workflow 
 
 Establish the workspace, development environment, standards, and technical foundation required for feature development.
 
-### Authentication — Planned
+### Authentication — In progress
 
-Implement the complete authentication and session flow between the mobile application and backend.
+Registration, access and refresh tokens, protected API access, secure mobile
+session restoration, logout, theming, and mobile server-state foundations are
+implemented together under
+[#34](https://github.com/matmrozdev/reward-goals/issues/34) and are pending the
+normal review and merge workflow.
 
 ### Goals — Planned
 
@@ -73,4 +77,3 @@ Implement the core product flow for recording progress, calculating goal state, 
 Improve testing, reliability, CI/CD, observability, documentation, release automation, and overall production readiness.
 
 This roadmap is intentionally high-level. Milestones and [GitHub Issues](https://github.com/matmrozdev/reward-goals/issues) track the detailed work and are the source of truth for current status.
-

@@ -15,9 +15,32 @@ Client-side validation improves the experience but never replaces backend valida
 
 ## Technology
 
-The application uses React Native, Expo, and TypeScript.
+The application uses React Native, Expo, Expo Router, and TypeScript. React
+Native Unistyles owns the adaptive light/dark theme and semantic design tokens
+under `src/theme`. Business-independent, accessible presentation primitives
+live under `src/ui`.
+
+TanStack React Query owns server-state caching and mutation lifecycles. React
+Hook Form and Zod provide form state and client-side usability validation.
+Expo SecureStore protects native refresh-token persistence; access tokens and
+web authentication sessions remain in memory.
 
 Additional libraries should be introduced only when they solve a concrete problem. The project prefers maintainability, accessible user experiences, clear state ownership, and observable failure modes over unnecessary abstraction.
+
+## Authentication ownership
+
+Generic HTTP transport lives under `src/api`, provider composition under
+`src/providers`, and secure persistence mechanisms under `src/storage`.
+Authentication requests, screens, hooks, session ownership, and token keys stay
+inside `src/features/auth`. Expo Router route files remain thin and protect the
+authenticated route group using runtime session state.
+
+The mobile foundation work is tracked by
+[#32](https://github.com/matmrozdev/reward-goals/issues/32) for theming and
+reusable components,
+[#33](https://github.com/matmrozdev/reward-goals/issues/33) for React Query, and
+the coordinated authentication delivery in
+[#34](https://github.com/matmrozdev/reward-goals/issues/34).
 
 ## Product experience
 
@@ -28,4 +51,3 @@ Choose a goal -> take action -> record progress -> understand status -> receive 
 ```
 
 This is a conceptual flow, not a commitment to unreleased screens or detailed reward mechanics.
-

@@ -30,7 +30,11 @@ PostgreSQL is the selected relational database. Prisma is intended to provide:
 
 Database schema changes should be made through migrations and committed to version control. The schema and migration history—not this Wiki—will be the source of truth for table-level implementation details.
 
+The current authentication schema contains users and refresh sessions. User
+emails are normalized before persistence, password hashes are never returned,
+and only refresh-token digests are stored. Refresh-session consumption and
+replacement occur transactionally.
+
 ## Data ownership
 
 User-owned resources must be scoped to the authenticated user in backend queries and domain logic. Identifier knowledge alone must never grant access to another user's data.
-

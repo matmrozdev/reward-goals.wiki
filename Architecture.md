@@ -36,7 +36,9 @@ reward-goals/
 
 ### `apps/mobile`
 
-The React Native application, built with Expo and TypeScript.
+The React Native application, built with Expo and TypeScript. Its current
+application foundations include Expo Router, React Native Unistyles, TanStack
+React Query, React Hook Form, Zod, and Expo SecureStore.
 
 ### `apps/api`
 
@@ -55,5 +57,6 @@ The architecture favors explicit boundaries over premature abstraction:
 - persistence concerns stay behind backend services;
 - shared code is introduced only where ownership and reuse are clear.
 
-Prisma and PostgreSQL are part of the planned persistence architecture and will become current implementation details when their schema and migrations are added to the repository.
-
+Prisma and PostgreSQL are current persistence implementation details. Committed
+migrations define the user and refresh-session foundation, while the API owns
+authentication, token rotation, validation, and persistence access.
