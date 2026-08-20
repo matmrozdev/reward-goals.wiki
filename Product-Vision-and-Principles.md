@@ -35,13 +35,19 @@ These findings provide a product rationale, not a clinical claim. Reward Goals i
 
 Goals represent outcomes or habits that a user chooses to work towards. A goal contains the information needed to understand and track its state.
 
+The finalized [Goal Domain Contract](Goal-Domain-Contract) defines the MVP
+behavior shared by the upcoming API and mobile implementation.
+
 ### Progress
 
 Progress represents advancement towards a goal. It should be understandable, recordable with low friction, and presented with clear feedback.
 
 ### Rewards
 
-Rewards add a motivational layer to goal achievement. The product direction favors meaningful, transparent, and autonomy-supportive rewards. Exact mechanics will evolve through implementation and validation and are intentionally not specified here.
+Rewards add a motivational layer to Goal progress. The product direction favors
+meaningful, transparent, and autonomy-supportive rewards. The MVP supports the
+limited behavior described in the [Goal Domain Contract](Goal-Domain-Contract);
+broader reward mechanics remain future direction.
 
 ## Product principles
 
@@ -54,4 +60,3 @@ Reward Goals should remain:
 - respectful of user autonomy;
 - flexible enough for different personal goals;
 - honest about what the product can and cannot do.
-

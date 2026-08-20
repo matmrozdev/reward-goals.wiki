@@ -8,6 +8,7 @@ The product explores how clear goals, understandable progress, and meaningful re
 
 - [Product Vision and Principles](Product-Vision-and-Principles)
 - [MVP](MVP)
+- [Goal Domain Contract](Goal-Domain-Contract)
 - [Architecture](Architecture)
 - [Backend and Data](Backend-and-Data)
 - [Mobile Application](Mobile-Application)
@@ -40,7 +41,13 @@ The technology stack may evolve as the project develops.
 
 ## Current status
 
-Reward Goals is under active development. The repository currently contains the foundational Expo/React Native mobile application and NestJS API in a pnpm workspace. Prisma, PostgreSQL, Docker-based local infrastructure, authentication, domain functionality, and broader CI/CD capabilities describe the agreed direction and will be documented as implemented only when they land in the application.
+Reward Goals is under active development. The repository contains the
+foundational Expo/React Native mobile application and NestJS API in a pnpm
+workspace, with Prisma, PostgreSQL, Docker-based local infrastructure, and the
+end-to-end authentication foundation implemented. The
+[MVP Goal domain contract](Goal-Domain-Contract) is finalized, and user-owned
+Goal management is the next delivery area. Its API and mobile functionality
+remain pending until the linked implementation issues are completed.
 
 Development is organized through GitHub Issues, milestones, feature branches, pull requests, and automated checks. Detailed implementation work belongs in [GitHub Issues](https://github.com/matmrozdev/reward-goals/issues); this Wiki stays intentionally high-level.
 
@@ -49,4 +56,3 @@ Development is organized through GitHub Issues, milestones, feature branches, pu
 - [Source code](https://github.com/matmrozdev/reward-goals)
 - [Issues](https://github.com/matmrozdev/reward-goals/issues)
 - [Pull requests](https://github.com/matmrozdev/reward-goals/pulls)
-

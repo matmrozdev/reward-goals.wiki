@@ -60,3 +60,10 @@ The architecture favors explicit boundaries over premature abstraction:
 Prisma and PostgreSQL are current persistence implementation details. Committed
 migrations define the user and refresh-session foundation, while the API owns
 authentication, token rotation, validation, and persistence access.
+
+The finalized [Goal Domain Contract](Goal-Domain-Contract) extends these
+boundaries for the next delivery area: the backend will own Goal lifecycle,
+resource ownership, progress history, and authoritative derived state, while
+the mobile application will present and submit user actions. The contract is
+complete; the Goal persistence, API, and mobile functionality are not yet
+implemented.

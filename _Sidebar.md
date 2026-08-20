@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Product Vision and Principles](Product-Vision-and-Principles)
 - [MVP](MVP)
+- [Goal Domain Contract](Goal-Domain-Contract)
 - [Architecture](Architecture)
 - [Backend and Data](Backend-and-Data)
 - [Mobile Application](Mobile-Application)

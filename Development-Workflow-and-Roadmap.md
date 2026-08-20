@@ -68,18 +68,21 @@ The repository's current agent and Git hooks contain the authoritative workflow 
 
 Establish the workspace, development environment, standards, and technical foundation required for feature development.
 
-### Authentication — In progress
+### Authentication — Implemented
 
 Registration, access and refresh tokens, protected API access, secure mobile
 session restoration, logout, theming, and mobile server-state foundations are
 implemented together under
-[#34](https://github.com/matmrozdev/reward-goals/issues/34). Native iOS and
-Android smoke verification remains before the coordinated authentication
-foundation is considered complete.
+[#34](https://github.com/matmrozdev/reward-goals/issues/34).
 
-### Goals — Planned
+### Goals — Current delivery area
 
-Introduce user-owned goal-management functionality.
+The MVP [Goal Domain Contract](Goal-Domain-Contract) is finalized under
+[#39](https://github.com/matmrozdev/reward-goals/issues/39). API persistence,
+integration coverage, and mobile Goal management remain pending under
+[#40](https://github.com/matmrozdev/reward-goals/issues/40) through
+[#43](https://github.com/matmrozdev/reward-goals/issues/43), coordinated by
+[#46](https://github.com/matmrozdev/reward-goals/issues/46).
 
 ### Progress and Rewards — Planned
 
