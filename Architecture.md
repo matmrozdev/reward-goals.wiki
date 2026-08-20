@@ -38,7 +38,10 @@ reward-goals/
 
 The React Native application, built with Expo and TypeScript. Its current
 application foundations include Expo Router, React Native Unistyles, TanStack
-React Query, React Hook Form, Zod, and Expo SecureStore.
+React Query, React Hook Form, Zod, Expo SecureStore, and Callstack native bottom
+tabs. Expo Router owns route state; platform-specific tab adapters provide
+native iOS/Android navigation and a JavaScript web fallback without duplicating
+navigation state.
 
 ### `apps/api`
 

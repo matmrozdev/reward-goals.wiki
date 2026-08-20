@@ -68,6 +68,11 @@ The repository's current agent and Git hooks contain the authoritative workflow 
 
 Establish the workspace, development environment, standards, and technical foundation required for feature development.
 
+Authenticated mobile navigation now uses native iOS/Android bottom tabs with a
+themed web fallback under
+[#44](https://github.com/matmrozdev/reward-goals/issues/44). Only Goals and
+Account are top-level tabs; nested Goal workflows remain Stack routes.
+
 ### Authentication — Implemented
 
 Registration, access and refresh tokens, protected API access, secure mobile

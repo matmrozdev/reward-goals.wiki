@@ -15,10 +15,14 @@ Client-side validation improves the experience but never replaces backend valida
 
 ## Technology
 
-The application uses React Native, Expo, Expo Router, and TypeScript. React
-Native Unistyles owns the adaptive light/dark theme and semantic design tokens
-under `src/theme`. Business-independent, accessible presentation primitives
-live under `src/ui`.
+The application uses React Native, Expo, Expo Router, and TypeScript. Expo
+Router remains the source of truth for file-based routes. Authenticated iOS and
+Android builds render top-level destinations with Callstack's
+`react-native-bottom-tabs` and `@bottom-tabs/react-navigation`; web uses Expo
+Router's JavaScript bottom-tab navigator as a graceful fallback. React Native
+Unistyles owns the adaptive light/dark theme and semantic design tokens under
+`src/theme`. Business-independent, accessible presentation primitives live
+under `src/ui`.
 
 TanStack React Query owns server-state caching and mutation lifecycles. React
 Hook Form and Zod provide form state and client-side usability validation.
@@ -41,6 +45,21 @@ reusable components,
 [#33](https://github.com/matmrozdev/reward-goals/issues/33) for React Query, and
 the coordinated authentication delivery in
 [#34](https://github.com/matmrozdev/reward-goals/issues/34).
+
+## Navigation ownership
+
+The authenticated application exposes only current top-level destinations as
+tabs: Goals and Account. Goal detail, creation, and editing remain nested Stack
+routes outside the tab navigator, so adding a feature route does not implicitly
+add a tab. The root session-aware navigator owns authentication protection and
+does not mount authenticated tabs until session restoration succeeds.
+
+Native tab configuration is isolated in a platform-specific adapter. It uses
+native icons and behavior on iOS and Android, while the web adapter preserves
+the same route names, labels, history behavior, theme colors, and accessible
+navigation. Tab screens account for safe areas and native content insets. This
+navigation foundation is implemented under
+[#44](https://github.com/matmrozdev/reward-goals/issues/44).
 
 ## Goal ownership
 
