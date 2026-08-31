@@ -41,10 +41,11 @@ The technology stack may evolve as the project develops.
 
 ## Current status
 
-Reward Goals is under active development. The repository contains the
-foundational Expo/React Native mobile application and NestJS API in a pnpm
-workspace, with Prisma, PostgreSQL, Docker-based local infrastructure, and the
-end-to-end authentication foundation implemented. The
+The functional Reward Goals MVP is complete and the project remains under active
+development toward release readiness. The repository contains the Expo/React
+Native mobile application and NestJS API in a pnpm workspace, with Prisma,
+PostgreSQL, Docker-based local infrastructure, and the end-to-end authentication
+foundation implemented. The
 [MVP Goal domain contract](Goal-Domain-Contract) is finalized, and user-owned
 Goal management is implemented across the authenticated API, real-database
 integration coverage, and mobile list, detail, creation, editing, archival, and

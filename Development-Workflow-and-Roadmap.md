@@ -64,7 +64,7 @@ The repository's current agent and Git hooks contain the authoritative workflow 
 
 ## Roadmap
 
-### Foundation — In progress
+### Foundation — Implemented
 
 Establish the workspace, development environment, standards, and technical foundation required for feature development.
 
@@ -94,7 +94,7 @@ creation, editing, archival, restoration, and abandonment are implemented under
 Goal management delivery coordinated by
 [#46](https://github.com/matmrozdev/reward-goals/issues/46).
 
-### Progress and Rewards — In progress
+### Progress and Rewards — MVP implemented
 
 The authenticated, date-aware Dashboard summary and its mobile integration are
 implemented under [#63](https://github.com/matmrozdev/reward-goals/issues/63),
