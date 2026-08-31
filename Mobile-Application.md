@@ -33,11 +33,13 @@ Additional libraries should be introduced only when they solve a concrete proble
 
 ## Authentication ownership
 
-Generic HTTP transport lives under `src/api`, provider composition under
-`src/providers`, and secure persistence mechanisms under `src/storage`.
-Authentication requests, screens, hooks, session ownership, and token keys stay
-inside `src/features/auth`. Expo Router route files remain thin and protect the
-authenticated route group using runtime session state.
+Generic HTTP transport lives under `src/api`, application-scoped context and
+provider composition under `src/providers`, and generic secure persistence
+mechanisms under `src/storage`. Authentication requests, screens, and hooks stay
+inside `src/features/auth`; session orchestration and token persistence are
+grouped under that feature's `session/` and `storage/` owners. Expo Router route
+files remain thin and protect the authenticated route group using runtime
+session state.
 
 The mobile foundation work is tracked by
 [#32](https://github.com/matmrozdev/reward-goals/issues/32) for theming and
