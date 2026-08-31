@@ -94,9 +94,15 @@ creation, editing, archival, restoration, and abandonment are implemented under
 Goal management delivery coordinated by
 [#46](https://github.com/matmrozdev/reward-goals/issues/46).
 
-### Progress and Rewards — Planned
+### Progress and Rewards — In progress
 
-Implement the core product flow for recording progress, calculating goal state, and making associated rewards available.
+The authenticated, date-aware Dashboard summary and its mobile integration are
+implemented under [#63](https://github.com/matmrozdev/reward-goals/issues/63),
+[#64](https://github.com/matmrozdev/reward-goals/issues/64), and
+[#65](https://github.com/matmrozdev/reward-goals/issues/65). Users can record or
+undo count progress from the Dashboard and see progress toward the nearest
+locked Reward. Broader reward claiming, repeatable rewards, and advanced
+progress mechanics remain planned.
 
 ### Quality and Portfolio — Planned
 

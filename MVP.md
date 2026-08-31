@@ -16,7 +16,9 @@ Authenticated users can create and manage only their own Goals through the
 implemented API. The mobile application can list owned Goals and show their
 details, progress, schedule, lifecycle status, and optional reward. Mobile
 creation, editing, archival, restoration, and abandonment controls are also
-implemented. Mobile progress actions remain pending.
+implemented. The Dashboard uses authenticated server data for the user's local
+day and supports recording or undoing count progress.
+
 The finalized [Goal Domain Contract](Goal-Domain-Contract) defines finite and
 ongoing Goals, optional weekday schedules, lifecycle behavior, archival, and
 history-preserving editing rules for the implementation.
@@ -44,7 +46,11 @@ integration coverage and the mobile read experience are complete under
 [#41](https://github.com/matmrozdev/reward-goals/issues/41) and
 [#42](https://github.com/matmrozdev/reward-goals/issues/42). Mobile Goal
 management is complete under
-[#43](https://github.com/matmrozdev/reward-goals/issues/43).
+[#43](https://github.com/matmrozdev/reward-goals/issues/43). Dashboard schedule
+metadata, the authenticated summary API, and its mobile integration are complete
+under [#63](https://github.com/matmrozdev/reward-goals/issues/63),
+[#64](https://github.com/matmrozdev/reward-goals/issues/64), and
+[#65](https://github.com/matmrozdev/reward-goals/issues/65).
 
 ## Out of scope
 

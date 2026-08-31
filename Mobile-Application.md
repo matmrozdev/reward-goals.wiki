@@ -73,6 +73,19 @@ Goals, choose optional schedules and rewards, archive or restore Goals, and
 confirm abandonment. This Goal management delivery is tracked under
 [#43](https://github.com/matmrozdev/reward-goals/issues/43).
 
+## Dashboard ownership
+
+Dashboard requests, query keys, server-state hooks, mapping utilities, and
+business-specific presentation live under `src/features/dashboard`. The screen
+requests a summary for the device's local date and IANA time zone, presents
+scheduled Goals and the nearest locked Reward, and reuses Goal-owned mutations
+to record or undo progress. Loading, failure, empty, and mutation states remain
+mobile presentation concerns; ownership, validation, lifecycle transitions, and
+stored progress remain authoritative on the API. This delivery is tracked under
+[#63](https://github.com/matmrozdev/reward-goals/issues/63),
+[#64](https://github.com/matmrozdev/reward-goals/issues/64), and
+[#65](https://github.com/matmrozdev/reward-goals/issues/65).
+
 ## Product experience
 
 The mobile experience should keep the core loop legible:

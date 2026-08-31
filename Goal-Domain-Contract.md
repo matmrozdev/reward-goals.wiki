@@ -8,8 +8,9 @@ product contract for the API and mobile delivery tracked in
 
 The contract, authenticated Goal API, real-database integration coverage, and
 mobile Goal list, detail, creation, editing, archival, restoration, and
-abandonment experiences are implemented. Mobile progress actions remain
-pending under the separate Progress & Rewards delivery area.
+abandonment experiences are implemented. The Dashboard also supports recording
+and undoing count progress through the authenticated API while keeping the
+backend authoritative.
 
 ## MVP behavior
 
@@ -47,7 +48,9 @@ punishment mechanics.
 A schedule is optional and represents planning or reminder intent. The MVP
 supports selected weekdays, including an `Every day` convenience in the mobile
 interface. The backend represents `Every day` canonically as all seven weekdays
-rather than as a separate schedule type.
+rather than as a separate schedule type. A Goal may also store an optional
+local wall-clock time for Dashboard presentation; notification delivery remains
+outside this slice.
 
 Schedule does not determine whether progress is valid. An activity planned for
 Wednesday still counts if completed on Thursday, and a missed scheduled day

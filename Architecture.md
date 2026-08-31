@@ -70,5 +70,7 @@ backend owns Goal lifecycle, resource ownership, progress history, and
 authoritative derived state. The mobile application now reads that state through
 feature-owned authenticated queries and presents Goal lists and details without
 becoming the source of truth. Feature-owned mutations submit Goal creation,
-editing, archival, restoration, and abandonment actions while the API remains
-authoritative. Mobile progress actions remain pending.
+editing, archival, restoration, abandonment, and count-progress actions while
+the API remains authoritative. The Dashboard feature owns its authenticated,
+date-aware summary query and maps server data into presentation models without
+duplicating Goal or Reward state locally.
